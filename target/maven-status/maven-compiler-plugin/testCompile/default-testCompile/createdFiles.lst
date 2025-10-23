@@ -1,0 +1,9 @@
+PageObjects\Logintest.class
+PageObjects\HomePage.class
+PageObjects\Myaccount.class
+PageObjects\PracticeForm.class
+TestCases\tc1.class
+utilities\ExtentReportManager.class
+TestBase\BaseClass.class
+PageObjects\BasePage.class
+TestCases\tc2.class
