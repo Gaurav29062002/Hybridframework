@@ -2,7 +2,7 @@
 <testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-10-23T19:57:14 IST" name="Suite" finished-at="2025-10-23T19:58:00 IST" duration-ms="45472">
+  <suite started-at="2025-10-24T08:07:22 IST" name="Suite" finished-at="2025-10-24T08:09:38 IST" duration-ms="136318">
     <groups>
       <group name="Master">
         <method signature="tc1.register()[pri:0, instance:TestCases.tc1@41e36e46]" name="register" class="TestCases.tc1"/>
@@ -15,9 +15,9 @@
         <method signature="tc2.verify_login()[pri:0, instance:TestCases.tc2@2145b572]" name="verify_login" class="TestCases.tc2"/>
       </group> <!-- Regression -->
     </groups>
-    <test started-at="2025-10-23T19:57:14 IST" name="Test" finished-at="2025-10-23T19:58:00 IST" duration-ms="45472">
+    <test started-at="2025-10-24T08:07:22 IST" name="Test" finished-at="2025-10-24T08:09:38 IST" duration-ms="136318">
       <class name="TestCases.tc1">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:TestCases.tc1@41e36e46]" started-at="2025-10-23T19:57:15 IST" name="setup" finished-at="2025-10-23T19:57:30 IST" duration-ms="15646" status="PASS">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:TestCases.tc1@41e36e46]" started-at="2025-10-24T08:07:22 IST" name="setup" finished-at="2025-10-24T08:08:32 IST" duration-ms="69859" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -33,17 +33,17 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="register()[pri:0, instance:TestCases.tc1@41e36e46]" started-at="2025-10-23T19:57:30 IST" name="register" finished-at="2025-10-23T19:57:35 IST" duration-ms="4769" status="PASS">
+        <test-method signature="register()[pri:0, instance:TestCases.tc1@41e36e46]" started-at="2025-10-24T08:08:32 IST" name="register" finished-at="2025-10-24T08:08:42 IST" duration-ms="9238" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- register -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:TestCases.tc1@41e36e46]" started-at="2025-10-23T19:57:35 IST" name="teardown" finished-at="2025-10-23T19:57:36 IST" duration-ms="871" status="PASS">
+        <test-method is-config="true" signature="teardown()[pri:0, instance:TestCases.tc1@41e36e46]" started-at="2025-10-24T08:08:42 IST" name="teardown" finished-at="2025-10-24T08:08:43 IST" duration-ms="1105" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- teardown -->
       </class> <!-- TestCases.tc1 -->
       <class name="TestCases.tc2">
-        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:TestCases.tc2@2145b572]" started-at="2025-10-23T19:57:36 IST" name="setup" finished-at="2025-10-23T19:57:50 IST" duration-ms="14223" status="PASS">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:TestCases.tc2@2145b572]" started-at="2025-10-24T08:08:43 IST" name="setup" finished-at="2025-10-24T08:08:58 IST" duration-ms="15665" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -59,11 +59,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="verify_login()[pri:0, instance:TestCases.tc2@2145b572]" started-at="2025-10-23T19:57:50 IST" name="verify_login" finished-at="2025-10-23T19:57:59 IST" duration-ms="8895" status="PASS">
+        <test-method signature="verify_login()[pri:0, instance:TestCases.tc2@2145b572]" started-at="2025-10-24T08:08:58 IST" name="verify_login" finished-at="2025-10-24T08:09:38 IST" duration-ms="39351" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- verify_login -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:TestCases.tc2@2145b572]" started-at="2025-10-23T19:57:59 IST" name="teardown" finished-at="2025-10-23T19:58:00 IST" duration-ms="681" status="PASS">
+        <test-method is-config="true" signature="teardown()[pri:0, instance:TestCases.tc2@2145b572]" started-at="2025-10-24T08:09:38 IST" name="teardown" finished-at="2025-10-24T08:09:38 IST" duration-ms="627" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- teardown -->
